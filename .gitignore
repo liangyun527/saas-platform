@@ -1,0 +1,27 @@
+# 忽略node_modules目录
+**/node_modules/
+
+# 忽略环境配置文件
+**/.env
+
+# 忽略构建输出目录
+**/build/
+**/dist/
+**/out/
+
+# 忽略IDE文件
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 忽略操作系统文件
+.DS_Store
+Thumbs.db
+
+# 忽略日志文件
+*.log
+logs/
+
+# 忽略测试覆盖率报告
+coverage/
